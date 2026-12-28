@@ -240,7 +240,7 @@ All **LeetCode solutions** are maintained separately in my dedicated **LeetCode 
 └── README.md
 ```
 
-> **Note:** LeetCode questions are solved in my separate [LeetCode Solutions Repository]
+> **Note:** LeetCode questions are solved in my separate [LeetCode Solutions Repository] (https://github.com/lavanyaag23/Leetcode-Solutions)
 
 ## 📅 Progress Tracker
 
